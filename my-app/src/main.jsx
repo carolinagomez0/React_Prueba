@@ -6,14 +6,10 @@ import './index.css'
 /*import { Estados } from './Componets/Estados'*/
 /*import { Propiedades } from './Componets/Propiedades'*/
 import { Sumar } from './Componets/Sumar'
+import { Listanombres } from './Componets/Listanombres'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    {/* <App /> */}
-    {/* <Estados/> */}
-    {/* <Propiedades/> */}
-    {/* <Maps/> */}
-    <Sumar/> 
-
+    <Listanombres/>
   </StrictMode>
 )
